@@ -2,7 +2,7 @@ import { Link } from '@tanstack/react-router'
 import { Mail, MapPin } from 'lucide-react'
 import type { ReactNode } from 'react'
 
-const REPO_URL = 'https://github.com/riyhs/personal-website'
+const REPO_URL = 'https://github.com/kangsudarid/personal-website'
 
 const footerLinks = [
   {
@@ -105,7 +105,7 @@ export function Footer() {
               <a href="mailto:riyaldi.dev@gmail.com" className="underline-offset-2 hover:underline">riyaldi.dev@gmail.com</a>
             </span>
             <span className="inline-flex items-center gap-2">
-              <MapPin size={16} aria-hidden />Sukoharjo, Indonesia
+              <MapPin size={16} aria-hidden />Lamongan, Indonesia
             </span>
           </div>
         </div>
