@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
     meta: [
       {
         title:
-          "Riyaldi Hasan - Software Engineer & Personal Portfolio (riyaldi.dev)",
+          "Sudar Blogger - Personal Web Portfolio",
       },
       {
         name: "description",
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
       {
         name: "keywords",
         content:
-          "Riyaldi, Riyaldi Hasan, Riyaldi Hasan Setiawan, riyhs, riyaldi.dev, Software Engineer, Personal Portfolio, Web Developer, Fullstack Developer, Android Developer, Machine Learning Engineer, Universitas Sebelas Maret, Sukoharjo",
+          "Sudar, Sudar Blogger, Personal Blog Sudar, Kang Sudar, Sudar Blogger, Software Engineer, Personal Portfolio, Web Developer, Fullstack Developer, Android Developer, Machine Learning Engineer, Universitas Sebelas Maret, Lamongan",
       },
       {
         property: "og:title",
@@ -41,11 +41,11 @@ export const Route = createFileRoute("/")({
         content:
           "Riyaldi (Riyaldi Hasan Setiawan) — Software Engineer and CS undergraduate. Personal portfolio of Riyaldi Hasan based in Sukoharjo, Indonesia.",
       },
-      { property: "og:url", content: "https://riyaldi.dev/" },
+      { property: "og:url", content: "https://www.sudarblogger.com/" },
       { property: "og:type", content: "website" },
       { property: "og:image", content: "https://riyaldi.dev/img/website.webp" },
-      { property: "og:image:alt", content: "Riyaldi Hasan Setiawan" },
-      { name: "twitter:title", content: "Riyaldi Hasan - Software Engineer" },
+      { property: "og:image:alt", content: "Nauval Sudarmanto" },
+      { name: "twitter:title", content: "Kang Sudar - Software Engineer" },
       {
         name: "twitter:description",
         content:
@@ -69,9 +69,9 @@ export const Route = createFileRoute("/")({
               "@type": "WebSite",
               name: "Riyaldi Hasan - Personal Website",
               alternateName: [
-                "Riyaldi",
-                "Riyaldi Hasan",
-                "Riyaldi Hasan Setiawan",
+                "Sudar",
+                "Kang Sudar",
+                "Sudar Blogger",
                 "riyhs",
               ],
               url: "https://riyaldi.dev",
@@ -80,7 +80,7 @@ export const Route = createFileRoute("/")({
               inLanguage: "en-US",
               publisher: {
                 "@type": "Person",
-                name: "Riyaldi Hasan Setiawan",
+                name: "Sudar Blogger",
                 url: "https://riyaldi.dev",
               },
             },
